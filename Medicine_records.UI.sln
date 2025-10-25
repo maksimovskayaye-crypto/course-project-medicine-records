@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Medicine_records.UI", "Medicine_records.UI\Medicine_records.UI.csproj", "{77200003-13B1-4090-8273-8498DE1EB894}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Medicine_records.Domain", "Medicine_records.Domain\Medicine_records.Domain.csproj", "{8CEF60D4-9367-4C25-B1DA-6A2838BE4394}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{77200003-13B1-4090-8273-8498DE1EB894}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77200003-13B1-4090-8273-8498DE1EB894}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77200003-13B1-4090-8273-8498DE1EB894}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77200003-13B1-4090-8273-8498DE1EB894}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8CEF60D4-9367-4C25-B1DA-6A2838BE4394}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CEF60D4-9367-4C25-B1DA-6A2838BE4394}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CEF60D4-9367-4C25-B1DA-6A2838BE4394}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CEF60D4-9367-4C25-B1DA-6A2838BE4394}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9B5F7CF0-D8CE-4FEC-9682-4099485E935E}
+	EndGlobalSection
+EndGlobal
